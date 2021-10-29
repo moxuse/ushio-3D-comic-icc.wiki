@@ -4,4 +4,4 @@ Welcome to the ushio-3D-comic-icc wiki!
 
 - ~~[カメラの始点終点の設定方法(Unity)](カメラの始点終点の設定方法)~~
 
-- [gltfモデルデータの書き出し](gltfモデルデータの書き出し)
+- [gltfモデルデータの書き出し(Blender)](gltfモデルデータの書き出し)
