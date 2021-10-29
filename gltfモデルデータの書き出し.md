@@ -21,3 +21,17 @@
 ![1img](https://github.com/moxuse/ushio-3D-comic-icc/wiki/image/export_1.png "1img")
 
 書き出した .glb ファイルは `/we/data/model/` に置きます。置いたら `data/config.json` の `fileName` に書き出したファイル名を指定しておきます。
+
+## config.json の設定
+
+config.json ではスクロールのスピード、カメラの始点終点座標、モデルファイル名などを設定しておけます。
+
+| fileName ||| 読み込む.glbモデルファイルの名前 |
+| - | - | - | - |
+| camera ||||
+|| speed || スクロールの速度 |
+|| begin |||
+||| x, y, z | カメラの開始点の座標 |
+|| end |||
+||| x, y, z | カメラの終点座標 |
+
