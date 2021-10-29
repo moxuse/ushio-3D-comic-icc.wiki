@@ -1,6 +1,6 @@
-## gltfモデルデータの書き出し
+## glTF モデルデータの書き出し
 
-## Blender GLUT ファイルの書き出し
+## Blender glTF ファイルの書き出し
 
 書き出すオブジェクトを全て選択してしてからメニューの、`File >> Export >> glTF 2.0 (.glb/.gltf)` を選択
 
