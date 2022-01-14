@@ -1,6 +1,6 @@
-## gltfモデルデータの書き出し
+## glTF モデルデータの書き出し
 
-## Blender GLUT ファイルの書き出し
+## Blender glTF ファイルの書き出し
 
 書き出すオブジェクトを全て選択してしてからメニューの、`File >> Export >> glTF 2.0 (.glb/.gltf)` を選択
 
@@ -28,12 +28,9 @@ config.json ではスクロールのスピード、カメラの始点終点座�
 
 | fileName ||| 読み込む.glbモデルファイルの名前 |
 | - | - | - | - |
-| camera ||||
-|| speed || スクロールの速度 |
-|| begin |||
-||| x, y, z | カメラの開始点の座標 |
-|| end |||
-||| x, y, z | カメラの終点座標 |
+| camera | speed || スクロールの速度 |
+|| begin  | x, y, z | カメラの開始点の座標 |
+|| end | x, y, z | カメラの終点座標 |
 
 ## Bleder座標系 WeGL座標系の変換について
 
