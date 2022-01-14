@@ -35,3 +35,29 @@ config.json ではスクロールのスピード、カメラの始点終点座�
 || end |||
 ||| x, y, z | カメラの終点座標 |
 
+## Bleder座標系 WeGL座標系の変換について
+
+Blernder では 画面に対してZ軸が上方向になるのに対して、WebGLでは Y軸になります。なので、config.json での座標はZ軸とY軸を入れける必要が出てきます。また、Z方向の向きが逆になっているので、置き換え後の数値に -1 をかけた数値を指定します。例えば Blender 上で次のような座標がある場合、
+
+`
+{
+  x: 0.3,
+  y: -0.7,
+  z: 0.1
+}
+`
+WebGL上では以下のようになります。
+
+`
+{
+  x: 0.3,
+  y: 0.1,
+  z: 0.7
+}
+`
+
+## Bleder座標系 の単位
+
+Blender上で座標を調べる場合は Metric（メートル、デフォルトではMetric)ではなく None を使って座標を調べます。
+
+![unit_setting](https://github.com/moxuse/ushio-3D-comic-icc/wiki/image/unit_setting.png "unit_setting")
