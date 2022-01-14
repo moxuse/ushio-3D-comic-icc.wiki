@@ -31,6 +31,8 @@ config.json ではスクロールのスピード、カメラの始点終点座�
 | camera | speed || スクロールの速度 |
 || begin  | x, y, z | カメラの開始点の座標 |
 || end | x, y, z | カメラの終点座標 |
+| fogStartDistance ||| フォグ処理の開始点の距離|
+| fogEndDistance ||| フォグ処理の終止点の距離|
 
 ## Bleder座標系 WeGL座標系の変換について
 
